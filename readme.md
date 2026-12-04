@@ -28,3 +28,8 @@ dotnet run
 | Главное меню | `1_glavnoe_menu.png` |
 | Игра «Отгадай ответ» | `2_otgadai_otvet.png` |
 | Сортировка массива | `3_sortirovka_massiva.png` |
+
+## Схемы
+* [Главное меню](1_glavnoe_menu.png)
+* [Отгадай ответ](2_otgadai_otvet.png)
+* [Сортировка массива](3_sortirovka_massiva.png)
